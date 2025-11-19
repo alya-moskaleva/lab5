@@ -39,7 +39,7 @@ def test_create_user_with_valid_email():
         "email": "s.s.sergeev@mail.com",
     }
 
-    # ВАЖНО: передаём данные в json, а не в params
+    # передаём данные в json, а не в params
     response = client.post("/api/v1/user", json=new_user_data)
 
     # Эндпоинт возвращает 201 и целочисленный id
